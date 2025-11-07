@@ -1,0 +1,27 @@
+using System;
+
+class Auto
+{
+    public string Marka;       //Promenljive/ atributi
+    public int Godiste;
+
+    public Auto(string marka, int godiste)   //Konstruktor
+    {
+        Marka = marka;           
+        Godiste = godiste;
+    }
+
+    public void Prikazi()      //Metoda
+    {
+        Console.WriteLine($"Auto: {Marka}, godište: {Godiste}");
+    }
+}
+
+class Program
+{
+    static void Main() 
+    {
+        Auto a = new Auto("Audi", 2010);   //Inicijalizacija klase
+        a.Prikazi();
+    }
+}
